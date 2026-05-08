@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Light Mode */
+.light-mode {
+  background-color: #f5f5f5;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background-color: #1a1a1a;
+  color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.app-container {
+  background-color: inherit;
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.light-mode .app-container {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+
+.dark-mode .app-container {
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+  background-color: #2a2a2a;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.input-section {
+  margin-bottom: 25px;
+}
+
+.input-section label {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.name-input {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+  font-family: inherit;
+}
+
+.light-mode .name-input {
+  background-color: #fff;
+  color: #333;
+  border-color: #ddd;
+}
+
+.light-mode .name-input:focus {
+  outline: none;
+  border-color: #667eea;
+  background-color: #fff;
+}
+
+.dark-mode .name-input {
+  background-color: #3a3a3a;
+  color: #f5f5f5;
+  border-color: #555;
+}
+
+.dark-mode .name-input:focus {
+  outline: none;
+  border-color: #88a8ff;
+  background-color: #3a3a3a;
+}
+
+.theme-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 30px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.light-mode .theme-btn {
+  background-color: #667eea;
+  color: white;
+}
+
+.light-mode .theme-btn:hover {
+  background-color: #5568d3;
+  transform: translateY(-2px);
+}
+
+.dark-mode .theme-btn {
+  background-color: #88a8ff;
+  color: #1a1a1a;
+}
+
+.dark-mode .theme-btn:hover {
+  background-color: #6b8dff;
+  transform: translateY(-2px);
+}
+
+.greeting-container {
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.light-mode .greeting-container {
+  background-color: #f0f4ff;
+  border: 2px solid #667eea;
+}
+
+.dark-mode .greeting-container {
+  background-color: #3a4a5a;
+  border: 2px solid #88a8ff;
+}
+
+.greeting-text {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.light-mode .greeting-text {
+  color: #667eea;
+}
+
+.dark-mode .greeting-text {
+  color: #88a8ff;
+}
